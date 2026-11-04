@@ -68,6 +68,8 @@ Blur and pixelation are offered for demos, but **black boxes are the safe defaul
 
 ## Run locally
 
+Requires Node.js 26 LTS (see `.nvmrc`) and, for the integration and E2E tests, `ffmpeg` on `PATH`.
+
 ```bash
 npm ci
 npm run vendor
@@ -81,7 +83,7 @@ Then open the printed local URL. Set `ONNXRUNTIME_NODE_INSTALL_CUDA=skip` when i
 ## CI/CD
 
 - `.github/workflows/ci.yml` runs unit/integration tests, vendors the runtime, installs ffmpeg, and runs a real-browser no-upload E2E test.
-- `.github/workflows/deploy-space.yml` uploads the static app to `cleanroom-ai/video-redaction` only when `HF_TOKEN` is configured.
+- `.github/workflows/deploy-space.yml` uploads the static app to `cleanroom-ai/video-redaction` only when `HF_TOKEN` is configured (Node 26, Python 3.14).
 
 ## Limitations
 
