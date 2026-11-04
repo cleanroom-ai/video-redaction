@@ -117,4 +117,4 @@ Built by **Parag Sawant** ([@paragpsawant](https://github.com/paragpsawant) · [
 
 ## Credits & licenses
 
-Apache-2.0 app code. Uses `@cleanroom-ai/core` (Apache-2.0), PP-OCRv6, YuNet, ONNX Runtime Web, transformers.js, and **Mediabunny 1.58.0** (MPL-2.0). Vendored license texts are written to `licenses/` by `npm run vendor`; model licenses are in `models/LICENSES/`.
+Apache-2.0 app code. Uses `@cleanroom-ai/core` (Apache-2.0), PP-OCRv6, YuNet, ONNX Runtime Web, transformers.js, and **Mediabunny 1.63.0** (MPL-2.0). Vendored license texts are written to `licenses/` by `npm run vendor`; model licenses are in `models/LICENSES/`.

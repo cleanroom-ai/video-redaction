@@ -18,4 +18,4 @@ mkdirSync(join(appDir, "vendor"), { recursive: true });
 mkdirSync(join(appDir, "licenses"), { recursive: true });
 copyFileSync(join(mediabunnyPkg, "dist", "bundles", "mediabunny.min.mjs"), join(appDir, "vendor", "mediabunny.mjs"));
 copyFileSync(join(mediabunnyPkg, "LICENSE"), join(appDir, "licenses", "mediabunny-MPL-2.0.txt"));
-console.log("   vendor/mediabunny.mjs (mediabunny 1.58.0 browser ESM bundle)");
+console.log("   vendor/mediabunny.mjs (mediabunny 1.63.0 browser ESM bundle)");

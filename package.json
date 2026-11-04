@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@cleanroom-ai/core": "github:cleanroom-ai/cleanroom-core#v0.1.6",
-    "mediabunny": "1.58.0"
+    "mediabunny": "1.63.0"
   },
   "devDependencies": {
     "@huggingface/transformers": "4.3.0",
